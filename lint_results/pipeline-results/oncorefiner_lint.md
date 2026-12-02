@@ -1,12 +1,12 @@
 # Nextflow lint results
 
-- Generated: 2026-11-27T00:09:41.825624038Z
+- Generated: 2026-12-02T00:14:52.645745538Z
 - Nextflow version: 26.11.0-edge
 - Summary: 27 warnings
 
 ## :warning: Warnings
 
-- Warning: `main.nf:137:26`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `main.nf:139:26`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
       def ch_cadd_header = Channel.value(

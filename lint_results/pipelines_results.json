@@ -2,7 +2,7 @@
   "nallo": {
     "full_name": "genomic-medicine-sweden/nallo",
     "html_url": "https://github.com/genomic-medicine-sweden/nallo",
-    "commit": "f4c34e37042c98579a656453a20793fc13927409",
+    "commit": "3fc7cc06003b69e47f74f89804361fe61b0c7dad",
     "errors": 0,
     "warnings": 110,
     "parse_error": false,
@@ -52,9 +52,9 @@
   "nf-autoseq": {
     "full_name": "genomic-medicine-sweden/nf-autoseq",
     "html_url": "https://github.com/genomic-medicine-sweden/nf-autoseq",
-    "commit": "a1a37c027b71db435cef1f06c943967a7fb24017",
+    "commit": "4c62d2bbbfbe5abf5929a9bfd894bb08bc389da3",
     "errors": 0,
-    "warnings": 44,
+    "warnings": 45,
     "parse_error": false,
     "prints_help": true,
     "has_versions_mix": true
@@ -82,7 +82,7 @@
   "oncorefiner": {
     "full_name": "clinical-genomics/oncorefiner",
     "html_url": "https://github.com/clinical-genomics/oncorefiner",
-    "commit": "53d31559cc60da0a0b153d3129f66d05a393da17",
+    "commit": "50abde80b774434fb28e40ce1382a9339add909b",
     "errors": 0,
     "warnings": 27,
     "parse_error": false,

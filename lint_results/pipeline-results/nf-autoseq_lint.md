@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-01T00:15:00.676310487Z
+- Generated: 2026-12-02T00:14:36.511225773Z
 - Nextflow version: 26.11.0-edge
-- Summary: 44 warnings
+- Summary: 45 warnings
 
 ## :warning: Warnings
 
@@ -231,6 +231,13 @@
   ```
 
 - Warning: `modules/nf-core/gridss/preprocess/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/msisensor2/msi/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
