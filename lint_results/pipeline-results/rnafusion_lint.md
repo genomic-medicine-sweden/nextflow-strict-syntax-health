@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-13T00:13:34.554784224Z
-- Nextflow version: 26.10.3
-- Summary: 43 warnings
+- Generated: 2026-12-03T00:17:11.349746846Z
+- Nextflow version: 26.11.0-edge
+- Summary: 44 warnings
 
 ## :warning: Warnings
 
@@ -238,6 +238,13 @@
   ```
 
 - Warning: `modules/nf-core/samtools/stats/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/seqtk/sample/main.nf:20:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
