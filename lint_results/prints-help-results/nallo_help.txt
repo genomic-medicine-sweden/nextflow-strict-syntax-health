@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-schema@2.7.0
-Launching `./main.nf` [jolly_escher] revision: 2e9812a0e0
+Launching `./main.nf` [fabulous_kalman] revision: 2e9812a0e0
 
 
                                        _                              _ _      _
@@ -338,6 +338,7 @@ d4z4]
   --paraphase_config                           [string]  Configuration file for Paraphase. 
   --trgt_spanning_repeats_output_format        [string]  Output format for TRGT spanning repeats. Supported arguments are BAM or CRAM.  (accepted: bam, 
 cram) [default: bam]  
+  --splitubam_compression_level                [integer] Compression level for splitubam output. [default: 6] 
  !! Hiding 31 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
 
