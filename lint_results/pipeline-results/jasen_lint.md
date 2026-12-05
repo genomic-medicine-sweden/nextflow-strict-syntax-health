@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-11-18T00:12:06.371768055Z
+- Generated: 2026-12-05T00:11:09.645942821Z
 - Nextflow version: 26.11.0-edge
-- Summary: 69 errors, 60 warnings
+- Summary: 69 errors, 61 warnings
 
 ## :x: Errors
 
@@ -722,14 +722,21 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/samtools/main.nf:146:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/samtools/main.nf:100:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
       ^^^^
   ```
 
-- Warning: `modules/nf-core/samtools/main.nf:175:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/samtools/main.nf:176:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
+
+- Warning: `modules/nf-core/samtools/main.nf:205:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

@@ -22,9 +22,9 @@
   "jasen": {
     "full_name": "genomic-medicine-sweden/jasen",
     "html_url": "https://github.com/genomic-medicine-sweden/jasen",
-    "commit": "cdabf4b6e2a12683d77a27a6c8f6ad4e5bbdf70b",
+    "commit": "9e9178152befaa2037c0afac9ed11189e9f8e9f3",
     "errors": 69,
-    "warnings": 60,
+    "warnings": 61,
     "parse_error": false,
     "prints_help": null,
     "has_versions_mix": false
