@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-schema@2.7.0
-Launching `./main.nf` [fabulous_kalman] revision: 2e9812a0e0
+Launching `./main.nf` [berserk_legentil] revision: 2e9812a0e0
 
 
                                        _                              _ _      _

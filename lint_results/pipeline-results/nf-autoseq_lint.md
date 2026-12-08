@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-04T00:15:48.159839357Z
+- Generated: 2026-12-08T00:09:42.312656956Z
 - Nextflow version: 26.11.0-edge
 - Summary: 45 warnings
 
@@ -160,7 +160,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/gatk4/filtermutectcalls/main.nf:22:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/gatk4/filtermutectcalls/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

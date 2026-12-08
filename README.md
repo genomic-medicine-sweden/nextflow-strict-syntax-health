@@ -12,12 +12,12 @@ The goal is for all genomic-medicine-sweden pipelines to run without errors usin
 > See the [nf-core blog post](https://nf-co.re/blog/2025/nextflow_syntax_nf-core_roadmap) for details on the migration timeline.
 > **Fixing all errors from `nextflow lint` will be a requirement by early spring 2026.**
 
-- **Last updated:** 2026-12-07 00:10:21 UTC
+- **Last updated:** 2026-12-08 00:10:15 UTC
 - **Nextflow version:** 26.11.0-edge
 
 ## Pipelines
 
-- **Strict syntax:** 0 parse errors, 74 errors, 794 warnings across 12 pipelines
+- **Strict syntax:** 0 parse errors, 74 errors, 795 warnings across 12 pipelines
 - **Versions Mix:** 5/12 (41.7%) pipelines do not use the `ch_versions += +ch_versions.mix` anti-pattern
 - **Zero issues:** 0 pipelines (0.0%)
 
@@ -35,7 +35,7 @@ The goal is for all genomic-medicine-sweden pipelines to run without errors usin
 | Pipeline                                                                          | Parse Error | Errors | Warnings | Prints Help |         Versions Mix          |                          Lint Output                          |                          Help Output                          |
 | --------------------------------------------------------------------------------- | :---------: | -----: | -------: | :---------: | :---------------------------: | :-----------------------------------------------------------: | :-----------------------------------------------------------: |
 | :x: [jasen](https://github.com/genomic-medicine-sweden/jasen)                     |     No      |     69 |       61 |      -      |      :white_check_mark:       |      [View](lint_results/pipeline-results/jasen_lint.md)      |                               -                               |
-| :x: [TRANA](https://github.com/genomic-medicine-sweden/TRANA)                     |     No      |      4 |       34 |      -      | :negative_squared_cross_mark: |      [View](lint_results/pipeline-results/TRANA_lint.md)      |                               -                               |
+| :x: [TRANA](https://github.com/genomic-medicine-sweden/TRANA)                     |     No      |      4 |       35 |      -      | :negative_squared_cross_mark: |      [View](lint_results/pipeline-results/TRANA_lint.md)      |                               -                               |
 | :x: [rarediseaserefs](https://github.com/genomic-medicine-sweden/rarediseaserefs) |     No      |      1 |        5 |      -      |      :white_check_mark:       | [View](lint_results/pipeline-results/rarediseaserefs_lint.md) |                               -                               |
 | :x: [tomte](https://github.com/genomic-medicine-sweden/tomte)                     |     No      |      0 |      156 |     No      | :negative_squared_cross_mark: |      [View](lint_results/pipeline-results/tomte_lint.md)      |    [View](lint_results/prints-help-results/tomte_help.txt)    |
 | :x: [raredisease](https://github.com/nf-core/raredisease)                         |     No      |      0 |      134 |     Yes     |      :white_check_mark:       |   [View](lint_results/pipeline-results/raredisease_lint.md)   | [View](lint_results/prints-help-results/raredisease_help.txt) |
