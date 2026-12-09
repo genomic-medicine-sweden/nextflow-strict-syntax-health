@@ -2,7 +2,7 @@
   "nallo": {
     "full_name": "genomic-medicine-sweden/nallo",
     "html_url": "https://github.com/genomic-medicine-sweden/nallo",
-    "commit": "625c401f95a2ec6780c8373810a1af9620ba1d8c",
+    "commit": "919ab60d4993d2fd2d57e179003f6885ee13526d",
     "errors": 0,
     "warnings": 110,
     "parse_error": false,
@@ -22,7 +22,7 @@
   "jasen": {
     "full_name": "genomic-medicine-sweden/jasen",
     "html_url": "https://github.com/genomic-medicine-sweden/jasen",
-    "commit": "9e9178152befaa2037c0afac9ed11189e9f8e9f3",
+    "commit": "6fbef7a99be16b4c2c60f8c808a23eab80a573db",
     "errors": 69,
     "warnings": 61,
     "parse_error": false,
@@ -42,7 +42,7 @@
   "TRANA": {
     "full_name": "genomic-medicine-sweden/TRANA",
     "html_url": "https://github.com/genomic-medicine-sweden/TRANA",
-    "commit": "7d1fde7cd03047c24c1b5990323814b29ad5b454",
+    "commit": "8e0bc9be473700d23ef46c59e4f85aa507a73ef4",
     "errors": 4,
     "warnings": 35,
     "parse_error": false,
@@ -52,9 +52,9 @@
   "nf-autoseq": {
     "full_name": "genomic-medicine-sweden/nf-autoseq",
     "html_url": "https://github.com/genomic-medicine-sweden/nf-autoseq",
-    "commit": "07ca5aca0585ac66a2baa9ab382b28ab1ef0577e",
+    "commit": "2d430d37c4065ae582098daee298c8f827a0dbe2",
     "errors": 0,
-    "warnings": 45,
+    "warnings": 46,
     "parse_error": false,
     "prints_help": true,
     "has_versions_mix": true

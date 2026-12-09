@@ -1,10 +1,17 @@
 # Nextflow lint results
 
-- Generated: 2026-12-08T00:09:42.312656956Z
+- Generated: 2026-12-09T00:12:19.222830476Z
 - Nextflow version: 26.11.0-edge
-- Summary: 45 warnings
+- Summary: 46 warnings
 
 ## :warning: Warnings
+
+- Warning: `modules/local/classify_tumor_only_snvs/main.nf:21:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+
+  ```nextflow
+      when:
+      ^^^^
+  ```
 
 - Warning: `modules/local/jumble/frankenplot/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
