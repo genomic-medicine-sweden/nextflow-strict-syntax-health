@@ -2,7 +2,7 @@
   "nallo": {
     "full_name": "genomic-medicine-sweden/nallo",
     "html_url": "https://github.com/genomic-medicine-sweden/nallo",
-    "commit": "919ab60d4993d2fd2d57e179003f6885ee13526d",
+    "commit": "0c7e79d711e40aa41d324ea722a544c13ac5208e",
     "errors": 0,
     "warnings": 110,
     "parse_error": false,
@@ -52,7 +52,7 @@
   "nf-autoseq": {
     "full_name": "genomic-medicine-sweden/nf-autoseq",
     "html_url": "https://github.com/genomic-medicine-sweden/nf-autoseq",
-    "commit": "2d430d37c4065ae582098daee298c8f827a0dbe2",
+    "commit": "491f01122eeb7efb18212d76407526d6f9bbcb6f",
     "errors": 0,
     "warnings": 46,
     "parse_error": false,
@@ -92,7 +92,7 @@
   "rnafusion": {
     "full_name": "nf-core/rnafusion",
     "html_url": "https://github.com/nf-core/rnafusion",
-    "commit": "ff0f30777cfb61909694d8d977e7fb964e8acb1c",
+    "commit": "2f01f37c2a907959327dd490992480a00496ce46",
     "errors": 0,
     "warnings": 44,
     "parse_error": false,

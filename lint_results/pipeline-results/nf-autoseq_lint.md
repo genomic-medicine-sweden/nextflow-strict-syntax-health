@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-09T00:12:19.222830476Z
+- Generated: 2026-12-10T00:13:20.731146266Z
 - Nextflow version: 26.11.0-edge
 - Summary: 46 warnings
 
@@ -13,7 +13,7 @@
       ^^^^
   ```
 
-- Warning: `modules/local/jumble/frankenplot/main.nf:16:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/local/jumble/frankenplot/main.nf:17:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:
