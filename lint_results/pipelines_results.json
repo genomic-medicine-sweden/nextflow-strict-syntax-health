@@ -42,9 +42,9 @@
   "TRANA": {
     "full_name": "genomic-medicine-sweden/TRANA",
     "html_url": "https://github.com/genomic-medicine-sweden/TRANA",
-    "commit": "8e0bc9be473700d23ef46c59e4f85aa507a73ef4",
+    "commit": "998d15e07d994e3dc84540ef3c32954e414547c4",
     "errors": 4,
-    "warnings": 35,
+    "warnings": 34,
     "parse_error": false,
     "prints_help": null,
     "has_versions_mix": true
@@ -52,7 +52,7 @@
   "nf-autoseq": {
     "full_name": "genomic-medicine-sweden/nf-autoseq",
     "html_url": "https://github.com/genomic-medicine-sweden/nf-autoseq",
-    "commit": "491f01122eeb7efb18212d76407526d6f9bbcb6f",
+    "commit": "756ad657abc5296caf23aa911c1239ec88f1e074",
     "errors": 0,
     "warnings": 46,
     "parse_error": false,
