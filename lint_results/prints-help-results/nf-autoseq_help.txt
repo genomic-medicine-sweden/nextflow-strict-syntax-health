@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.11.0-edge
 
 Downloading plugin nf-schema@2.5.1
-Launching `./main.nf` [mighty_albattani] revision: 0d2c250e25
+Launching `./main.nf` [amazing_maxwell] revision: fad4cd16fd
 
 WARN: Unrecognized config option 'validation.defaultIgnoreParams'
 WARN: Unrecognized config option 'validation.lenientMode'
@@ -42,10 +42,10 @@ Reference genome options
   --sage_known_hotspots_somatic     [string] Path to known somatic hotspots file for SAGE. 
   --sage_highconf_regions           [string] Path to high confidence regions file for SAGE. 
   --sage_pon                        [string] Path to Panel of Normals file for SAGE. 
-  --ensembl_vep_cache               [string] Path to Ensembl VEP cache directory. 
-  --hmf_ensembl_data                [string] Path to HMF Ensembl data resources directory. 
+  --ensembl_vep_cache               [string] Path to Ensembl VEP cache directory or a `.tar.gz` archive of it. 
+  --hmf_ensembl_data                [string] Path to HMF Ensembl data resources directory or a `.tar.gz` archive of it. 
   --curation_ann                    [string] Path to curation annotation file. 
-  --gridss_index                    [string] Path to GRIDSS genome index. 
+  --gridss_index                    [string] Path to GRIDSS genome index directory or a `.tar.gz` archive of it. 
   --gridss_config                   [string] Path to GRIDSS configuration file. 
   --gridss_pon_breakends            [string] Path to GRIDSS Panel of Normals breakends file. 
   --gridss_pon_breakpoints          [string] Path to GRIDSS Panel of Normals breakpoints file. 
@@ -81,9 +81,8 @@ subclonality [default: 0.2]
   --purecn_error                    [number]  Expected sequencing error rate passed to PureCN for modelling variant allele frequencies 
 [default: 0.0005]  
   --minaf                           [number]  Minimum variant allele frequency for a SNV to be considered by PureCN [default: 0.01] 
-  --ensembl_vep_cache_tar           [string]  Path to Ensembl VEP cache tar archive 
-  --gridss_index_tar                [string]  Path to GRIDSS index tar archive 
-  --hmf_ensembl_data_tar            [string]  Path to HMF Ensembl data tar archive 
+  --mutect2_pon_vcf                 [string]  Path to VCF file of Panel of Normal samples to provide for mutect2 for tumor only analyses. 
+  --mutect2_pon_tbi                 [string]  Path to TBI file of Panel of Normal samples to provide for mutect2 for tumor only analyses. 
 
 Generic options
   --multiqc_methods_description     [string]          Custom MultiQC yaml file containing HTML including a methods description. 
