@@ -32,7 +32,7 @@
   "metaval": {
     "full_name": "genomic-medicine-sweden/metaval",
     "html_url": "https://github.com/genomic-medicine-sweden/metaval",
-    "commit": "344029bb95dba471bb4e7ff5b39a488c2423c27c",
+    "commit": "5143474a64f7ac84c1ba22ecf2d995a7e1f94dbf",
     "errors": 0,
     "warnings": 39,
     "parse_error": false,
@@ -42,7 +42,7 @@
   "TRANA": {
     "full_name": "genomic-medicine-sweden/TRANA",
     "html_url": "https://github.com/genomic-medicine-sweden/TRANA",
-    "commit": "998d15e07d994e3dc84540ef3c32954e414547c4",
+    "commit": "d5a1376a2083380292ec03175c2b68c156ce62f6",
     "errors": 4,
     "warnings": 34,
     "parse_error": false,
