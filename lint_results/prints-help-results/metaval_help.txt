@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.12.0-edge
 
 Downloading plugin nf-schema@2.7.3
-Launching `./main.nf` [loving_kay] revision: 6830e582d4
+Launching `./main.nf` [tender_gilbert] revision: 6830e582d4
 
 
 ----------------------------------------------------
@@ -14,7 +14,7 @@ Launching `./main.nf` [loving_kay] revision: 6830e582d4
 | |_| | |  | |___) |_____| | | | | |  __/ || (_| |\ V / (_| | |
  \____|_|  |_|____/      |_| |_| |_|\___| \__\__,_| \_/ \__,_|_|
 
-  genomic-medicine-sweden/metaval 1.0.0
+  genomic-medicine-sweden/metaval 1.1.0dev
 ----------------------------------------------------
 Typical pipeline command:
 
@@ -96,6 +96,9 @@ Generic options
  
  !! Hiding 17 param(s), use the `--showHidden` parameter to show them !!
 ------------------------------------------------------
+
+* The pipeline
+    https://doi.org/10.5281/zenodo.25282165
 
 * The nf-core framework
     https://doi.org/10.1038/s41587-020-0439-x

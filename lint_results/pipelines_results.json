@@ -32,7 +32,7 @@
   "metaval": {
     "full_name": "genomic-medicine-sweden/metaval",
     "html_url": "https://github.com/genomic-medicine-sweden/metaval",
-    "commit": "ea987ffaecdd6920d98022e2e21a4eb49dca9793",
+    "commit": "01d651ab1b77f281534b2b84da573cebeb5e76bb",
     "errors": 0,
     "warnings": 39,
     "parse_error": false,
@@ -52,7 +52,7 @@
   "nf-autoseq": {
     "full_name": "genomic-medicine-sweden/nf-autoseq",
     "html_url": "https://github.com/genomic-medicine-sweden/nf-autoseq",
-    "commit": "ad1867ebee8f0ee3cbb9a491d056ff48e6ae9cee",
+    "commit": "e4b39a8913e4ef0d9907bdbf85588c488cc80ae2",
     "errors": 0,
     "warnings": 46,
     "parse_error": false,
@@ -92,7 +92,7 @@
   "rnafusion": {
     "full_name": "nf-core/rnafusion",
     "html_url": "https://github.com/nf-core/rnafusion",
-    "commit": "2f01f37c2a907959327dd490992480a00496ce46",
+    "commit": "a2f4f71fa068d7fb8a7bf87b70c5786c05689908",
     "errors": 0,
     "warnings": 44,
     "parse_error": false,

@@ -1,10 +1,9 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.11.0-edge
+ N E X T F L O W   ~  version 26.12.0-edge
 
-Downloading plugin nf-schema@2.7.3
-Launching `./main.nf` [grave_torvalds] revision: 21496b4820
+Launching `./main.nf` [irreverent_pesquet] revision: 21496b4820
 
 Parameter `outdir` is required but no value was provided
 
