@@ -1,10 +1,10 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.11.0-edge
+ N E X T F L O W   ~  version 26.12.0-edge
 
 Downloading plugin nf-schema@2.6.1
-Launching `./main.nf` [disturbed_faggin] revision: 9a295f4334
+Launching `./main.nf` [tiny_dayhoff] revision: 9a295f4334
 
 Typical pipeline command:
 
@@ -57,7 +57,7 @@ Reference genome options
 [default: homo_sapiens]  
 
 Annotation options
-  --vep_cache_version              [integer] Specify the version of the VEP cache provided to the `--vep_cache` option. [default: 112] 
+  --vep_cache_version              [integer] Specify the version of the VEP cache provided to the `--vep_cache` option. [default: 115] 
   --vep_cache                      [string]  Path to vep's cache directory. 
   --vep_plugin_files               [string]  Databases used by both named and custom plugins to annotate variants. 
   --vcfanno_extra                  [string]  Path to a VCF file containing annotations. 

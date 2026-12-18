@@ -2,7 +2,7 @@
   "nallo": {
     "full_name": "genomic-medicine-sweden/nallo",
     "html_url": "https://github.com/genomic-medicine-sweden/nallo",
-    "commit": "fa539b27cf2858d060e1dcebc331c23661a0a622",
+    "commit": "67411d74554a2b1cba324f8fdac59b36984f91e3",
     "errors": 0,
     "warnings": 110,
     "parse_error": false,
@@ -52,7 +52,7 @@
   "nf-autoseq": {
     "full_name": "genomic-medicine-sweden/nf-autoseq",
     "html_url": "https://github.com/genomic-medicine-sweden/nf-autoseq",
-    "commit": "e4b39a8913e4ef0d9907bdbf85588c488cc80ae2",
+    "commit": "ee4410cfa3182c38136003c29dd3a516153a8287",
     "errors": 0,
     "warnings": 46,
     "parse_error": false,
@@ -82,7 +82,7 @@
   "oncorefiner": {
     "full_name": "clinical-genomics/oncorefiner",
     "html_url": "https://github.com/clinical-genomics/oncorefiner",
-    "commit": "50abde80b774434fb28e40ce1382a9339add909b",
+    "commit": "63d58ebac9227d4f1d220d7ca312477fc7389d56",
     "errors": 0,
     "warnings": 27,
     "parse_error": false,
@@ -92,7 +92,7 @@
   "rnafusion": {
     "full_name": "nf-core/rnafusion",
     "html_url": "https://github.com/nf-core/rnafusion",
-    "commit": "a2f4f71fa068d7fb8a7bf87b70c5786c05689908",
+    "commit": "72777fc0c6a5858fd101160df344a4fa706f5206",
     "errors": 0,
     "warnings": 44,
     "parse_error": false,
@@ -112,9 +112,9 @@
   "taxprofiler": {
     "full_name": "nf-core/taxprofiler",
     "html_url": "https://github.com/nf-core/taxprofiler",
-    "commit": "550a86f4534e1bca5265c523a1b96630cba49a83",
+    "commit": "0d36588a18c290bc860e01d2f642ad867d4ca838",
     "errors": 0,
-    "warnings": 90,
+    "warnings": 93,
     "parse_error": false,
     "prints_help": true,
     "has_versions_mix": true

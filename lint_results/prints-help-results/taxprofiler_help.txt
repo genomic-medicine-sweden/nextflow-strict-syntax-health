@@ -1,10 +1,9 @@
 $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
 
 
- N E X T F L O W   ~  version 26.11.0-edge
+ N E X T F L O W   ~  version 26.12.0-edge
 
-Downloading plugin nf-schema@2.7.3
-Launching `./main.nf` [cheeky_keller] revision: 92dac02512
+Launching `./main.nf` [ecstatic_galileo] revision: 92dac02512
 
 
 ------------------------------------------------------
@@ -185,6 +184,15 @@ Classifier) [default: BlastN]
   --run_metacache                                        [boolean] Turn on profiling with metacache. Requires database to be present CSV file passed to --databases 
  
   --metacache_abundances                                 [boolean] Print all mapping information in separate columns (rank, taxon name, taxon ids). 
+  --run_sourmash                                         [boolean] Turn on profiling with sourmash. 
+  --sourmash_save_matches                                [boolean] Save matched signatures from sourmash gather. 
+  --sourmash_save_unassigned                             [boolean] Save unassigned portion of the query signature from sourmash gather. 
+  --sourmash_save_prefetch                               [boolean] Saves all signatures matched during gather's internal prefetch step to a signature file.
+
+> Modifies 
+tool parameter(s):
+> - sourmash gather: `--save-prefetch`  
+  --sourmash_save_prefetch_csv                           [boolean] Save sourmash gather prefetch results as a CSV. 
 
 Postprocessing and visualisation options
   --run_profile_standardisation                          [boolean] Turn on standardisation of taxon tables across profilers 
