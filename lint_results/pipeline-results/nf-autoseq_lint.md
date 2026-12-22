@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-18T03:27:46.716535815Z
+- Generated: 2026-12-22T05:01:46.378767925Z
 - Nextflow version: 26.12.0-edge
-- Summary: 46 warnings
+- Summary: 49 warnings
 
 ## :warning: Warnings
 
@@ -326,4 +326,25 @@
   ```nextflow
       when:
       ^^^^
+  ```
+
+- Warning: `subworkflows/local/call_somatic_snvs/main.nf:128:15`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+      .branch { meta, mutect2_vcf, mutect2_tbi, sage_vcf ->
+                ^^^^
+  ```
+
+- Warning: `subworkflows/local/call_somatic_snvs/main.nf:128:21`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+      .branch { meta, mutect2_vcf, mutect2_tbi, sage_vcf ->
+                      ^^^^^^^^^^^
+  ```
+
+- Warning: `subworkflows/local/call_somatic_snvs/main.nf:128:34`: Parameter was not used -- prefix with `_` to suppress warning
+
+  ```nextflow
+      .branch { meta, mutect2_vcf, mutect2_tbi, sage_vcf ->
+                                   ^^^^^^^^^^^
   ```
