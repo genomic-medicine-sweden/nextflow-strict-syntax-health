@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-22T05:01:13.714790698Z
+- Generated: 2026-12-23T04:13:32.383782811Z
 - Nextflow version: 26.12.0-edge
 - Summary: 110 warnings
 
@@ -650,7 +650,7 @@
       ^^^^
   ```
 
-- Warning: `modules/nf-core/somalier/relate/main.nf:23:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
+- Warning: `modules/nf-core/somalier/relate/main.nf:24:5`: The `when` section is deprecated -- use conditional logic in the calling workflow, or the `process.when` config option to disable a process at runtime
 
   ```nextflow
       when:

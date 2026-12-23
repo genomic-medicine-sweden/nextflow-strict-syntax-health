@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.12.0-edge
 
 Downloading plugin nf-schema@2.7.3
-Launching `./main.nf` [pensive_planck] revision: 4912ead23f
+Launching `./main.nf` [compassionate_curry] revision: 4912ead23f
 
 
                                        _                              _ _      _
@@ -285,6 +285,8 @@ two parents. By default same as `--genmod_compound_snv_threshold`.
 parents. By default same as `--genmod_compound_sv_penalty`.  
   --genmod_compound_trio_sv_threshold          [integer] Genmod compound threshold for SVs. Applied in families with at least one affected individual with 
 two parents. By default same as `--genmod_compound_sv_threshold`.  
+  --genmod_models_phased                       [boolean] Pass `--phased` to genmod models, so that compound heterozygotes are evaluated using phasing 
+information. Requires phased variants.  
   --plot_chromograph_autozygosity              [boolean] Whether to plot chromograph autozygosity plots in the chromograph subworkflow. This requires SNVs to 
 be annotated with allele frequencies, and is therefore false by default unless 
 `--bcftools_roh_af_tag` and `--rhocallviz_af_tag` have been set, in which case it is assumed that 

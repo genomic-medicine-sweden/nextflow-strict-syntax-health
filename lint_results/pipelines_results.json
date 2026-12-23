@@ -2,7 +2,7 @@
   "nallo": {
     "full_name": "genomic-medicine-sweden/nallo",
     "html_url": "https://github.com/genomic-medicine-sweden/nallo",
-    "commit": "c5806b70f79dac7f805d27611ccaab8d08868894",
+    "commit": "f38fef4cba0b49c29dbd55bf5ed4b7fcffec91cb",
     "errors": 0,
     "warnings": 110,
     "parse_error": false,
@@ -22,7 +22,7 @@
   "jasen": {
     "full_name": "genomic-medicine-sweden/jasen",
     "html_url": "https://github.com/genomic-medicine-sweden/jasen",
-    "commit": "f442657dd9a299b273e711ebbf85a47374d256b8",
+    "commit": "500fdead5883f8968d386962256ba3c9a6d689f7",
     "errors": 69,
     "warnings": 61,
     "parse_error": false,
