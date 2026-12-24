@@ -4,7 +4,7 @@ $ NXF_SYNTAX_PARSER=v2 nextflow run . --help
  N E X T F L O W   ~  version 26.12.0-edge
 
 Downloading plugin nf-schema@2.6.1
-Launching `./main.nf` [stoic_meucci] revision: 9a295f4334
+Launching `./main.nf` [stupefied_einstein] revision: 9a295f4334
 
 Typical pipeline command:
 

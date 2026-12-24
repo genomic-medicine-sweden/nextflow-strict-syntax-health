@@ -1,8 +1,8 @@
 # Nextflow lint results
 
-- Generated: 2026-12-19T03:23:10.381471603Z
+- Generated: 2026-12-24T04:22:32.735435250Z
 - Nextflow version: 26.12.0-edge
-- Summary: 27 warnings
+- Summary: 28 warnings
 
 ## :warning: Warnings
 
@@ -186,6 +186,13 @@
   ```nextflow
       ].findAll { key, value -> value != null }
                   ^^^
+  ```
+
+- Warning: `subworkflows/local/utils_nfcore_oncorefiner_pipeline/main.nf:385:50`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+
+  ```nextflow
+                "Missing: ${missing.collect { "--${it}" }.join(', ')}."
+                                                   ^^
   ```
 
 - Warning: `subworkflows/local/vcf_annotate_linx_fusions/main.nf:32:5`: Parameter was not used -- prefix with `_` to suppress warning

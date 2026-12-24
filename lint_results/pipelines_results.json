@@ -2,7 +2,7 @@
   "nallo": {
     "full_name": "genomic-medicine-sweden/nallo",
     "html_url": "https://github.com/genomic-medicine-sweden/nallo",
-    "commit": "f38fef4cba0b49c29dbd55bf5ed4b7fcffec91cb",
+    "commit": "be0a63f78747e7039518aec07bf9f3200539b312",
     "errors": 0,
     "warnings": 110,
     "parse_error": false,
@@ -42,7 +42,7 @@
   "TRANA": {
     "full_name": "genomic-medicine-sweden/TRANA",
     "html_url": "https://github.com/genomic-medicine-sweden/TRANA",
-    "commit": "d5a1376a2083380292ec03175c2b68c156ce62f6",
+    "commit": "a9a492e925e95d75dbc612e7a24d641cda196638",
     "errors": 4,
     "warnings": 34,
     "parse_error": false,
@@ -82,9 +82,9 @@
   "oncorefiner": {
     "full_name": "clinical-genomics/oncorefiner",
     "html_url": "https://github.com/clinical-genomics/oncorefiner",
-    "commit": "e90f2edafbe2ec3729bb800fa89caffaf318688e",
+    "commit": "666cd71a7de8fdd98386bdb0b8b229dab78f7c72",
     "errors": 0,
-    "warnings": 27,
+    "warnings": 28,
     "parse_error": false,
     "prints_help": true,
     "has_versions_mix": false
