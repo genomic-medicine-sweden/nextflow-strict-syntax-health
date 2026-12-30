@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-24T04:22:26.276810837Z
+- Generated: 2026-12-30T04:21:55.231885558Z
 - Nextflow version: 26.12.0-edge
 - Summary: 4 errors, 34 warnings
 
@@ -197,14 +197,14 @@
           ^^^^^^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_trana_pipeline/main.nf:98:9`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
+- Warning: `subworkflows/local/utils_nfcore_trana_pipeline/main.nf:99:9`: The use of `Channel` to access channel factories is deprecated -- use `channel` instead
 
   ```nextflow
           Channel
           ^^^^^^^
   ```
 
-- Warning: `subworkflows/local/utils_nfcore_trana_pipeline/main.nf:126:46`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `subworkflows/local/utils_nfcore_trana_pipeline/main.nf:127:46`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               .map { validateInputSamplesheet( it ) }
@@ -218,56 +218,56 @@
                                                                                                    ^^^^^^^
   ```
 
-- Warning: `workflows/trana.nf:63:68`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:64:68`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       ch_multiqc_files = ch_multiqc_files.mix(FASTQC.out.zip.collect{it[1]}.ifEmpty([]))
                                                                      ^^
   ```
 
-- Warning: `workflows/trana.nf:72:57`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:73:57`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               NANOPLOT_UNPROCESSED_READS.out.txt.collect{ it[1] }
                                                           ^^
   ```
 
-- Warning: `workflows/trana.nf:89:47`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:90:47`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   PORECHOP_ABI.out.log.collect{ it[1] }
                                                 ^^
   ```
 
-- Warning: `workflows/trana.nf:113:43`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:114:43`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   FILTLONG.out.log.collect{ it[1] }
                                             ^^
   ```
 
-- Warning: `workflows/trana.nf:127:43`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:128:43`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   CUTADAPT.out.log.collect{ it[1] }
                                             ^^
   ```
 
-- Warning: `workflows/trana.nf:150:51`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:151:51`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           NANOPLOT_PROCESSED_READS.out.txt.collect{ it[1] }
                                                     ^^
   ```
 
-- Warning: `workflows/trana.nf:185:16`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:186:16`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           .map { it[1] }  // Extract only the file path from the tuple (meta, path)
                  ^^
   ```
 
-- Warning: `workflows/trana.nf:200:20`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/trana.nf:201:20`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .map { meta, path -> path }
