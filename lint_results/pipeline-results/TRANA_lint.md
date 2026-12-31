@@ -1,6 +1,6 @@
 # Nextflow lint results
 
-- Generated: 2026-12-30T04:21:55.231885558Z
+- Generated: 2026-12-31T04:32:20.954265812Z
 - Nextflow version: 26.12.0-edge
 - Summary: 4 errors, 34 warnings
 
@@ -218,56 +218,56 @@
                                                                                                    ^^^^^^^
   ```
 
-- Warning: `workflows/trana.nf:64:68`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:65:68`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
       ch_multiqc_files = ch_multiqc_files.mix(FASTQC.out.zip.collect{it[1]}.ifEmpty([]))
                                                                      ^^
   ```
 
-- Warning: `workflows/trana.nf:73:57`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:74:57`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
               NANOPLOT_UNPROCESSED_READS.out.txt.collect{ it[1] }
                                                           ^^
   ```
 
-- Warning: `workflows/trana.nf:90:47`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:89:47`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   PORECHOP_ABI.out.log.collect{ it[1] }
                                                 ^^
   ```
 
-- Warning: `workflows/trana.nf:114:43`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:113:43`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   FILTLONG.out.log.collect{ it[1] }
                                             ^^
   ```
 
-- Warning: `workflows/trana.nf:128:43`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:127:43`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
                   CUTADAPT.out.log.collect{ it[1] }
                                             ^^
   ```
 
-- Warning: `workflows/trana.nf:151:51`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:150:51`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           NANOPLOT_PROCESSED_READS.out.txt.collect{ it[1] }
                                                     ^^
   ```
 
-- Warning: `workflows/trana.nf:186:16`: Implicit closure parameter is deprecated, declare an explicit parameter instead
+- Warning: `workflows/trana.nf:185:16`: Implicit closure parameter is deprecated, declare an explicit parameter instead
 
   ```nextflow
           .map { it[1] }  // Extract only the file path from the tuple (meta, path)
                  ^^
   ```
 
-- Warning: `workflows/trana.nf:201:20`: Parameter was not used -- prefix with `_` to suppress warning
+- Warning: `workflows/trana.nf:200:20`: Parameter was not used -- prefix with `_` to suppress warning
 
   ```nextflow
               .map { meta, path -> path }
